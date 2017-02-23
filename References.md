@@ -1,5 +1,3 @@
-## References
-
 **Basilisk**
 * BHoM:  
 C:\Users\<user>\Documents\GitHub\BHoM\Build\BHoM.dll
