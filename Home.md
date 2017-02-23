@@ -1,11 +1,16 @@
 ## References
 **Basilisk**
-* BHoM: C:\Users\<user>\Documents\GitHub\BHoM\Build\BHoM.dll
-* DynamoCore:  C:\Program Files\Dynamo\Dynamo Core\1.2\DynamoCore.dll
-* DynamoServices: C:\Program Files\Dynamo\Dynamo Core\1.2\DynamoServices.dll
-* ProtoGeometry: C:\Program Files\Dynamo\Dynamo Core\1.2\ProtoGeometry.dll
+* BHoM: 
+C:\Users\<user>\Documents\GitHub\BHoM\Build\BHoM.dll
+* DynamoCore:  
+C:\Program Files\Dynamo\Dynamo Core\1.2\DynamoCore.dll
+* DynamoServices: 
+C:\Program Files\Dynamo\Dynamo Core\1.2\DynamoServices.dll
+* ProtoGeometry: 
+C:\Program Files\Dynamo\Dynamo Core\1.2\ProtoGeometry.dll
 
 **CableNetDesign_Basilisk**
+
 TODO
 
 **FormFinding_Basilisk**
