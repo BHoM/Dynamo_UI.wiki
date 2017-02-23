@@ -18,7 +18,7 @@ TODO
 C:\Users\<user>\Documents\GitHub\BHoM\Build\BHoM.dll
 * DynamoCore:   
 C:\Program Files\Dynamo\Dynamo Core\1.2\DynamoCore.dll
-* DynamoServices: 
+* DynamoServices:  
  C:\Program Files\Dynamo\Dynamo Core\1.2\DynamoServices.dll
 * ProtoGeometry:  
 C:\Program Files\Dynamo\Dynamo Core\1.2\ProtoGeometry.dll
@@ -32,8 +32,8 @@ C:\Users\<user>\Documents\GitHub\BHoM_Engine\Build\MachineLearning_Engine.dll
 C:\Users\<user>\Documents\GitHub\BHoM\Build\BHoM.dll
 * DynamoCore:  
 C:\Program Files\Dynamo\Dynamo Core\1.2\DynamoCore.dll
-* DynamoServices: 
- C:\Program Files\Dynamo\Dynamo Core\1.2\DynamoServices.dll
+* DynamoServices:  
+C:\Program Files\Dynamo\Dynamo Core\1.2\DynamoServices.dll
 * ProtoGeometry:  
 C:\Program Files\Dynamo\Dynamo Core\1.2\ProtoGeometry.dll
 * ModelLaundry_Engine:  
@@ -46,7 +46,7 @@ C:\Users\<user>\Documents\GitHub\BHoM\Build\BHoM.dll
 C:\Users\<user>\Documents\GitHub\Mongo_Toolkit\Build\Mongo_Adapter.dll
 
 **Revit2016_Basilisk**
-* BHoM: 
+* BHoM:  
  C:\Users\<user>\Documents\GitHub\BHoM\Build\BHoM.dll
 * DynamoCore:   
 C:\Program Files\Dynamo\Dynamo Core\1.2\DynamoCore.dll
